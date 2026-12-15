@@ -1,3 +1,16 @@
+# derfinderPlot 1.48.4
+
+BUG FIXES
+
+* Restored the imports that `roxygen2` 8.1.2 dropped from the `NAMESPACE` in
+version 1.48.3. `roxygen2` 8 ignores unindented continuation lines of a
+multi-line `@importFrom` or `@importMethodsFrom` tag, so each of those tags is
+now written on its own line. This restores the imports of several `ggplot2`
+functions, such as `rel()` and `geom_segment()`, `GenomicRanges::gaps()`, and
+`graphics::polygon()`. Without them, `plotOverview()` failed with the error `could not
+find function "rel"` unless `ggplot2` was attached, and `plotCluster()` and
+`plotRegionCoverage()` could fail the same way.
+
 # derfinderPlot 1.48.3
 
 SIGNIFICANT USER-VISIBLE CHANGES

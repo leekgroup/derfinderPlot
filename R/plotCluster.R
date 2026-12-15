@@ -66,7 +66,7 @@
 #' @importMethodsFrom ggbio autoplot
 #' @importFrom reshape2 melt
 #' @importFrom ggplot2 autoplot aes scale_fill_manual ggplot geom_line ylab
-#' guides scale_y_continuous geom_segment
+#' @importFrom ggplot2 guides scale_y_continuous geom_segment
 #' @importFrom plyr ddply summarise
 #' @importFrom scales log2_trans log_trans
 #' @importFrom Seqinfo seqlevels

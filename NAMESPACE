@@ -37,12 +37,20 @@ importFrom(ggbio,
 importFrom(ggplot2,
   aes,
   autoplot,
+  element_blank,
+  element_text,
   geom_line,
+  geom_segment,
   geom_text,
   ggplot,
+  guides,
   labs,
+  rel,
   scale_colour_manual,
   scale_fill_manual,
+  scale_y_continuous,
+  theme,
+  xlab,
   ylab
 )
 importFrom(grDevices,
@@ -57,7 +65,10 @@ importFrom(graphics,
   matplot,
   mtext,
   par,
-  plot
+  plot,
+  plot.new,
+  polygon,
+  text
 )
 importFrom(limma,
   vennCounts,
@@ -82,6 +93,7 @@ importMethodsFrom(GenomicRanges,'$')
 importMethodsFrom(GenomicRanges,as.data.frame)
 importMethodsFrom(GenomicRanges,end)
 importMethodsFrom(GenomicRanges,findOverlaps)
+importMethodsFrom(GenomicRanges,gaps)
 importMethodsFrom(GenomicRanges,names)
 importMethodsFrom(GenomicRanges,range)
 importMethodsFrom(GenomicRanges,start)
