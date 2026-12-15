@@ -23,7 +23,7 @@ function."><!-- mathjax --><script src="https://cdnjs.cloudflare.com/ajax/libs/m
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">derfinderPlot</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.49.3</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.49.5</span>
       </span>
     </div>
 
@@ -173,8 +173,8 @@ base of the region as well as the summarized annotation information.</p>
 <span class="r-in"><span>    regions <span class="op">=</span> <span class="va">regions</span>,</span></span>
 <span class="r-in"><span>    genomicState <span class="op">=</span> <span class="va">genomicState</span><span class="op">$</span><span class="va">fullGenome</span>, minoverlap <span class="op">=</span> <span class="fl">1</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-14 03:52:11.190834 annotateRegions: counting</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-14 03:52:11.251616 annotateRegions: annotating</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:19:59.022534 annotateRegions: counting</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:19:59.055531 annotateRegions: annotating</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## Find nearest annotation with bumphunter::matchGenes()</span></span></span>
 <span class="r-in"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/rafalab/bumphunter" class="external-link">"bumphunter"</a></span><span class="op">)</span></span></span>
@@ -203,8 +203,8 @@ base of the region as well as the summarized annotation information.</p>
 <span class="r-in"><span><span class="co">## Get the region coverage</span></span></span>
 <span class="r-in"><span><span class="va">regionCov</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/derfinder/man/getRegionCoverage.html" class="external-link">getRegionCoverage</a></span><span class="op">(</span>fullCov <span class="op">=</span> <span class="va">fullCov</span>, regions <span class="op">=</span> <span class="va">regions</span><span class="op">)</span></span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> extendedMapSeqlevels: sequence names mapped from NCBI to UCSC for species homo_sapiens</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-14 03:52:57.547227 getRegionCoverage: processing chr21</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-14 03:52:57.577942 getRegionCoverage: done processing chr21</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:20:29.015026 getRegionCoverage: processing chr21</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:20:29.031343 getRegionCoverage: done processing chr21</span>
 <span class="r-in"><span><span class="co">#</span></span></span>
 <span class="r-in"><span><span class="co">## Make plots for the regions</span></span></span>
 <span class="r-in"><span><span class="fu">plotRegionCoverage</span><span class="op">(</span></span></span>
@@ -223,8 +223,8 @@ base of the region as well as the summarized annotation information.</p>
 <span class="r-in"><span>    annotatedRegions <span class="op">=</span> <span class="va">annotatedRegions</span>, whichRegions <span class="op">=</span> <span class="fl">1</span><span class="op">:</span><span class="fl">2</span>,</span></span>
 <span class="r-in"><span>    txdb <span class="op">=</span> <span class="va">TxDb.Hsapiens.UCSC.hg19.knownGene</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-14 03:52:57 plotRegionCoverage: extracting Tx info</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-14 03:53:08 plotRegionCoverage: getting Tx plot info</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:20:29 plotRegionCoverage: extracting Tx info</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:20:37 plotRegionCoverage: getting Tx plot info</span>
 <span class="r-plt img"><img src="plotRegionCoverage-4.png" alt="" width="700" height="433"></span>
 <span class="r-plt img"><img src="plotRegionCoverage-5.png" alt="" width="700" height="433"></span>
 <span class="r-plt img"><img src="plotRegionCoverage-6.png" alt="" width="700" height="433"></span>
