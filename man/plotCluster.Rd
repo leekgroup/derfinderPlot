@@ -100,6 +100,7 @@ plotCluster(
     txdb = TxDb.Hsapiens.UCSC.hg19.knownGene
 )
 ## Resize the plot window and the labels will look good.
+
 \dontrun{
 ## For a custom plot, check the ggbio and ggplot2 packages.
 ## Also feel free to look at the code for this function:

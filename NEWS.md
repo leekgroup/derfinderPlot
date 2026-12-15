@@ -1,3 +1,10 @@
+# derfinderPlot 1.48.3
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `derfinderPlot`.
+
 # derfinderPlot 1.48.2
 
 SIGNIFICANT USER-VISIBLE CHANGES
