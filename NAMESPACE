@@ -5,71 +5,83 @@ export(plotOverview)
 export(plotRegionCoverage)
 export(vennRegions)
 import(S4Vectors)
-importFrom(GenomeInfoDb,getChromInfoFromUCSC)
-importFrom(GenomeInfoDb,mapSeqlevels)
-importFrom(GenomeInfoDb,renameSeqlevels)
+importFrom(GenomeInfoDb,
+  getChromInfoFromUCSC,
+  mapSeqlevels,
+  renameSeqlevels
+)
 importFrom(GenomicFeatures,exonsBy)
-importFrom(GenomicRanges,GRangesList)
-importFrom(GenomicRanges,seqnames)
-importFrom(IRanges,resize)
-importFrom(IRanges,width)
+importFrom(GenomicRanges,
+  GRangesList,
+  seqnames
+)
+importFrom(IRanges,
+  resize,
+  width
+)
 importFrom(RColorBrewer,brewer.pal)
-importFrom(Seqinfo,'seqlengths<-')
-importFrom(Seqinfo,'seqlevels<-')
-importFrom(Seqinfo,seqinfo)
-importFrom(Seqinfo,seqlengths)
-importFrom(Seqinfo,seqlevels)
-importFrom(Seqinfo,seqlevelsInUse)
+importFrom(Seqinfo,
+  "seqlengths<-",
+  "seqlevels<-",
+  seqinfo,
+  seqlengths,
+  seqlevels,
+  seqlevelsInUse
+)
 importFrom(derfinder,extendedMapSeqlevels)
-importFrom(ggbio,plotIdeogram)
-importFrom(ggbio,theme_tracks_sunset)
-importFrom(ggbio,tracks)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,autoplot)
-importFrom(ggplot2,element_blank)
-importFrom(ggplot2,element_text)
-importFrom(ggplot2,geom_line)
-importFrom(ggplot2,geom_segment)
-importFrom(ggplot2,geom_text)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,guides)
-importFrom(ggplot2,labs)
-importFrom(ggplot2,rel)
-importFrom(ggplot2,scale_colour_manual)
-importFrom(ggplot2,scale_fill_manual)
-importFrom(ggplot2,scale_y_continuous)
-importFrom(ggplot2,theme)
-importFrom(ggplot2,xlab)
-importFrom(ggplot2,ylab)
-importFrom(grDevices,devAskNewPage)
-importFrom(grDevices,palette)
-importFrom(graphics,abline)
-importFrom(graphics,axis)
-importFrom(graphics,layout)
-importFrom(graphics,legend)
-importFrom(graphics,matplot)
-importFrom(graphics,mtext)
-importFrom(graphics,par)
-importFrom(graphics,plot)
-importFrom(graphics,plot.new)
-importFrom(graphics,polygon)
-importFrom(graphics,text)
-importFrom(limma,vennCounts)
-importFrom(limma,vennDiagram)
+importFrom(ggbio,
+  plotIdeogram,
+  theme_tracks_sunset,
+  tracks
+)
+importFrom(ggplot2,
+  aes,
+  autoplot,
+  geom_line,
+  geom_text,
+  ggplot,
+  labs,
+  scale_colour_manual,
+  scale_fill_manual,
+  ylab
+)
+importFrom(grDevices,
+  devAskNewPage,
+  palette
+)
+importFrom(graphics,
+  abline,
+  axis,
+  layout,
+  legend,
+  matplot,
+  mtext,
+  par,
+  plot
+)
+importFrom(limma,
+  vennCounts,
+  vennDiagram
+)
 importFrom(methods,is)
-importFrom(plyr,ddply)
-importFrom(plyr,summarise)
+importFrom(plyr,
+  ddply,
+  summarise
+)
 importFrom(reshape2,melt)
-importFrom(rlang,inform)
-importFrom(rlang,warn)
-importFrom(scales,log2_trans)
-importFrom(scales,log_trans)
+importFrom(rlang,
+  inform,
+  warn
+)
+importFrom(scales,
+  log2_trans,
+  log_trans
+)
 importFrom(utils,data)
 importMethodsFrom(GenomicRanges,'$')
 importMethodsFrom(GenomicRanges,as.data.frame)
 importMethodsFrom(GenomicRanges,end)
 importMethodsFrom(GenomicRanges,findOverlaps)
-importMethodsFrom(GenomicRanges,gaps)
 importMethodsFrom(GenomicRanges,names)
 importMethodsFrom(GenomicRanges,range)
 importMethodsFrom(GenomicRanges,start)

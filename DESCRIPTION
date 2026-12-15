@@ -1,14 +1,16 @@
 Package: derfinderPlot
 Type: Package
 Title: Plotting functions for derfinder
-Version: 1.49.3
-Date: 2026-12-12
+Version: 1.49.4
+Date: 2026-12-15
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
     = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X")),
     person(c("Andrew", "E."), "Jaffe", role = "aut",
     email = "andrew.jaffe@libd.org", comment = c(ORCID = "0000-0001-6886-1454")),
     person(c("Jeffrey", "T."), "Leek", role = c("aut", "ths"),
-    email = "jtleek@gmail.com", comment = c(ORCID = "0000-0002-2873-2671")))
+    email = "jtleek@gmail.com", comment = c(ORCID = "0000-0002-2873-2671")),
+    person("Nicholas", "Eagles", role = "ctb",
+    email = "nickeagles77@gmail.com", comment = c(ORCID = "0000-0002-9808-5254")))
 Depends:
     R(>= 3.2)
 Imports:
@@ -55,6 +57,6 @@ URL: https://github.com/leekgroup/derfinderPlot,
     https://leekgroup.github.io/derfinderPlot/
 BugReports: https://support.bioconductor.org/tag/derfinderPlot
 biocViews: DifferentialExpression, Sequencing, RNASeq, Software, Visualization, ImmunoOncology
-RoxygenNote: 7.3.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
