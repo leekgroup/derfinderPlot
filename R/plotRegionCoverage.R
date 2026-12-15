@@ -43,10 +43,10 @@
 #' @import S4Vectors
 #' @importFrom GenomicRanges GRangesList
 #' @importMethodsFrom GenomicRanges names start end '$' as.data.frame
-#' gaps findOverlaps
+#' @importMethodsFrom GenomicRanges gaps findOverlaps
 #' @importFrom Seqinfo seqlengths 'seqlengths<-' 'seqlevels<-' seqlevelsInUse
 #' @importFrom graphics abline axis layout legend matplot mtext par plot
-#' plot.new polygon text
+#' @importFrom graphics plot.new polygon text
 #' @importFrom grDevices devAskNewPage palette
 #' @importFrom methods is
 #'
